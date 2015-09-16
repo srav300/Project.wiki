@@ -4,11 +4,11 @@ As a user I can:
 - maintain daily logs containing dietary and exercise information to keep track of progress
 - add friends to see their progress 
 - check my progress to see how far I’ve come 
-- share my awesome custom recipes with my friends 
+- share custom recipes with my friends 
 - post questions on the forum to get help from others
-- answer forum question from other people 
+- answer forum question from other people to help the community
 - upload progress pictures to keep log of my progress
 - post blogs to share my thoughts and advice to others
 - search for a user to add them as a friend
 - be notified when I achieve a personal best 
-- share my achievements/personal best with my friends
+- share my achievements/personal bests with my friends
